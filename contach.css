@@ -1,0 +1,214 @@
+
+/* Body */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(224, 251, 252);
+}
+
+/* Header */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background-color: rgb(38, 70, 83);
+    z-index: 100;
+}
+
+/* Logo */
+.asset {
+    width: 80px;
+    margin: 8px 15px;
+    position: absolute;
+}
+
+/* Title */
+.title {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    margin: 14px 0;
+    white-space: nowrap;
+}
+
+.title a {
+    color: rgb(224, 251, 252);
+    text-decoration: none;
+}
+
+/* Navigation */
+nav {
+    position: absolute;
+    right: 30px;
+    top: 20px;
+}
+
+nav a {
+    color: aliceblue;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: rgb(224, 251, 252);
+}
+
+main {
+    width: 80%;
+    max-width: 500px;
+    margin: 90px auto 50px;
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+}
+
+input, textarea {
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+textarea {
+    height: 120px;
+}
+
+button {
+    padding: 12px;
+    background-color: rgb(38, 70, 83);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+
+.projects {
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* ----------------- Footer ----------------- */
+
+footer {
+    background-color: rgb(38, 70, 83);
+    padding: 20px 0;
+}
+
+.main-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 0 40px;
+}
+
+.left-footer,
+.right-footer {
+    flex: 1;
+}
+
+.info-left {
+    color: rgb(224, 251, 252);
+    text-align: left;
+}
+
+.info-right {
+    color: rgb(224, 251, 252);
+    text-align: right;
+}
+
+.info-center {
+    color: rgb(224, 251, 252);
+    text-align: center;
+    width: 100%;
+    margin-top: 15px;
+}
+
+
+/* ----------------- Hamburger Menu ----------------- */
+
+.menu-toggle {
+    display: none;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    width: 35px;
+    height: 30px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background-color: rgb(224, 251, 252);
+    margin: 5px auto;
+    border-radius: 5px;
+}
+
+
+@media (max-width: 900px) {
+
+    .header {
+        height: 60px;
+    }
+
+    .asset {
+        width: 70px;
+        margin: 3px 10px;
+    }
+
+    .title {
+        font-size: 14px;
+        margin-top: 12px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 180px;
+        margin: 0;
+        background-color: rgb(38, 70, 83);
+        flex-direction: column;
+        text-align: center;
+        padding: 10px;
+        box-sizing: border-box;
+        border-radius: 0 0 10px 10px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        display: block;
+        padding: 15px;
+        font-size: 16px;
+    }
+
+
+    main {
+        margin-top: 70px;
+    }
+
+
+}
+    

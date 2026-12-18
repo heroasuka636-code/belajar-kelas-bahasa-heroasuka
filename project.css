@@ -1,0 +1,308 @@
+
+/* ================= BODY ================= */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: rgb(224, 251, 252);
+}
+
+
+/* ================= HEADER ================= */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background-color: rgb(38, 70, 83);
+    z-index: 100;
+}
+
+/* Logo */
+
+.asset {
+    width: 80px;
+    margin: 8px 15px;
+    position: absolute;
+}
+
+/* Title */
+
+.title {
+    position: absolute;
+    left: 50%;
+    top: 0;
+    transform: translateX(-50%);
+    margin: 14px 0;
+    white-space: nowrap;
+}
+
+.title a {
+    color: rgb(224, 251, 252);
+    text-decoration: none;
+}
+
+/* Navigation */
+
+nav {
+    position: absolute;
+    right: 30px;
+    top: 20px;
+}
+
+nav a {
+    color: aliceblue;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: rgb(224, 251, 252);
+}
+
+
+/* ================= PROJECTS ================= */
+
+#projects {
+    padding: 90px 40px 40px;
+    text-align: center;
+}
+
+/* Project Heading */
+
+.project-heading {
+    color: rgb(38, 70, 83);
+}
+
+/* Description */
+
+.header-description {
+    font-size: 18px;
+    margin-bottom: 30px;
+    line-height: 1.6;
+}
+
+/* Flex Container */
+
+.items {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+/* Flex Item */
+
+.item {
+    width: 290px;
+    padding: 20px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Images */
+
+.item img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+/* Heading */
+
+.item h3 {
+    color: rgb(38, 70, 83);
+}
+
+/* Paragraph */
+
+.item p {
+    color: rgb(60, 60, 60);
+    line-height: 1.6;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer{
+    background-color: rgb(38, 70, 83);
+}
+
+.main-footer{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.left-footer{
+    margin-right: auto;
+    margin-left: 40px;
+}
+
+.right-footer{
+    margin-left: auto;
+    margin-right: 40px;
+}
+
+.center-footer{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.info-left{
+    color: rgb(224, 251, 252);
+    text-align: left;
+    width: 100%;
+}
+
+.info-right{
+    color: rgb(224, 251, 252);
+    text-align: right;
+    width: 100%;
+}
+
+.info-center{
+    color: rgb(224, 251, 252);
+    text-align: center;
+    width: 100%;
+    padding-top: 5px;
+    border-top: 1px solid rgb(38, 70, 83);
+
+}
+
+/* ================= BURGER MENU ================= */
+
+.menu-toggle {
+    display: none;
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    width: 35px;
+    height: 30px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 28px;
+    height: 3px;
+    background-color: rgb(224, 251, 252);
+    margin: 5px auto;
+    border-radius: 5px;
+}
+
+
+@media (max-width: 900px) {
+
+    .header {
+        height: 60px;
+    }
+
+    .asset {
+        width: 70px;
+        margin: 3px 10px;
+    }
+
+    .title {
+        font-size: 14px;
+        margin-top: 12px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        right: 0;
+        width: 180px;
+        margin: 0;
+        background-color: rgb(38, 70, 83);
+        flex-direction: column;
+        text-align: center;
+        padding: 10px;
+        box-sizing: border-box;
+        border-radius: 0 0 10px 10px;
+    }
+
+    nav.active {
+        display: flex;
+    }
+
+    nav a {
+        display: block;
+        padding: 15px;
+        font-size: 16px;
+    }
+
+
+    main {
+        margin-top: 70px;
+    }
+
+
+}
+
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 480px) {
+
+    .asset {
+        width: 55px;
+        margin: 7px;
+    }
+
+    .title {
+        font-size: 15px;
+        margin-top: 24px;
+    }
+
+    .menu-toggle {
+        right: 10px;
+    }
+
+    .project-heading {
+        font-size: 22px;
+    }
+
+    .header-description {
+        font-size: 14px;
+    }
+
+    .item {
+        padding: 15px;
+    }
+
+    .item img {
+        height: 180px;
+    }
+
+    .main-footer {
+        flex-direction: column;
+    }
+
+    .right-footer {
+        text-align: left;
+    }
+
+    .info-right {
+        text-align: left;
+    }
+
+}
